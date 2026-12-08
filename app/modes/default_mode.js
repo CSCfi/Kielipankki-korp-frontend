@@ -15298,6 +15298,7 @@ settings.corpora.paatalo_ihmisia = {
     within: within.sp,
     context: context.sp,
     attributes: attrlist.parsed_tdt_finer2_spaces,
+    features: ["finer2"],
     structAttributes: {
 	text_title: { label: "work_title", order: 2 },
 	text_year: { label: "text_year", order: 1 },
@@ -15323,6 +15324,7 @@ settings.corpora.paatalo_koillismaa = {
     within: within.sp,
     context: context.sp,
     attributes: attrlist.parsed_tdt_finer2_spaces,
+    features: ["finer2"],
     structAttributes: {
 	text_title: { label: "work_title", order: 2 },
 	text_year: { label: "text_year", order: 1 },
