@@ -15295,6 +15295,7 @@ settings.corpora.paatalo_ihmisia = {
         name: "CLARIN ACA +ID +BY +NC +NORED +DEP v2.2",
         urn: "urn:nbn:fi:lb-2019102106"
     },
+    status: "rc",
     within: within.sp,
     context: context.sp,
     attributes: attrlist.parsed_tdt_finer2_spaces,
@@ -15321,6 +15322,7 @@ settings.corpora.paatalo_koillismaa = {
         name: "CLARIN ACA +ID +BY +NC +NORED +DEP v2.2",
         urn: "urn:nbn:fi:lb-2019102106"
     },
+    status: "rc",
     within: within.sp,
     context: context.sp,
     attributes: attrlist.parsed_tdt_finer2_spaces,
