@@ -1,3 +1,13 @@
+<!-- Uusia aineistoversioita (julkaisuehdokkaita) lisätty Oulun yliopiston Päätalo-kokoelmaan 2026-12-11 -->
+
+<a href="http://urn.fi/urn:nbn:fi:lb-2023110922"
+target="_blank">Oulun yliopiston Päätalo-kokoelmaan (paatalo)</a> on lisätty
+kaksi julkaisuehdokasversiota Korpissa:
+<a href="http://urn.fi/urn:nbn:fi:lb-2026040901"
+target="_blank">Ihmisiä telineillä (paatalo-ihmisia-korp)</a> ja
+<a href="http://urn.fi/urn:nbn:fi:lb-2026040903"
+target="_blank">Koillismaa (paatalo-koillismaa-korp)</a>.
+
 <!-- Uusi aineistoversio (julkaisuehdokas): Raamatun jakeita uralilaisille kielille (Pabivus), rinnakkaiskorpus, versio 2 2026-09-29 -->
 
 <a href="http://urn.fi/urn:nbn:fi:lb-2024043001"
