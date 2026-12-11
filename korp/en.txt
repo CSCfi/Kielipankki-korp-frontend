@@ -1,3 +1,13 @@
+<!-- New corpus versions (release candidates) added to The University of Oulu Päätalo collection 2026-12-11 -->
+
+<a href="http://urn.fi/urn:nbn:fi:lb-2023110921"
+target="_blank">The University of Oulu Päätalo collection (paatalo)</a> now has
+two more versions available in Korp as a release candidates:
+<a href="http://urn.fi/urn:nbn:fi:lb-2026040901"
+target="_blank">Ihmisiä telineillä (paatalo-ihmisia-korp)</a> and
+<a href="http://urn.fi/urn:nbn:fi:lb-2026040903"
+target="_blank">Koillismaa (paatalo-koillismaa-korp)</a>.
+
 <!-- New corpus version (release candidate): Parallel Bible Verses for Uralic Studies (Pabivus), version 2 2026-09-29 -->
 
 <a href="http://urn.fi/urn:nbn:fi:lb-2024043001"
