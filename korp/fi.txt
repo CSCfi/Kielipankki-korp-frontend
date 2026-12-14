@@ -1,3 +1,12 @@
+<!-- Päivitetty aineisto (julkaisuehdokas): Raamatun jakeita uralilaisille kielille (Pabivus), rinnakkaiskorpus, versio 2 2026-12-14 -->
+
+Julkaisuehdokasversioon
+<a href="http://urn.fi/urn:nbn:fi:lb-2024043001"
+target="_blank">Raamatun jakeita uralilaisille kielille (Pabivus),
+rinnakkaiskorpus, versio 2, Korp (pabivus-v2-korp)</a> on tehty
+päivityksiä. Kieliversioden myv, mdf, koi, kpv ja liv dependenssijäsennyksiä sekä
+sanekattavuutta on parannettu.
+
 <!-- Uusi aineistoversio (julkaisuehdokas): Raamatun jakeita uralilaisille kielille (Pabivus), rinnakkaiskorpus, versio 2 2026-09-29 -->
 
 <a href="http://urn.fi/urn:nbn:fi:lb-2024043001"

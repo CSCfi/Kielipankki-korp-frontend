@@ -1,3 +1,12 @@
+<!-- Updated corpus (release candidate): Parallel Bible Verses for Uralic Studies (Pabivus), version 2 2026-12-14 -->
+
+Release candidate
+<a href="http://urn.fi/urn:nbn:fi:lb-2024043001"
+target="_blank">Parallel Bible Verses for Uralic Studies (Pabivus),
+version 2, Korp (pabivus-v2-korp)</a> has been updated.
+Dependencies and lexical coverage have been improved for
+the following languages: myv, mdf, koi, kpv and liv.
+
 <!-- New corpus version (release candidate): Parallel Bible Verses for Uralic Studies (Pabivus), version 2 2026-09-29 -->
 
 <a href="http://urn.fi/urn:nbn:fi:lb-2024043001"
