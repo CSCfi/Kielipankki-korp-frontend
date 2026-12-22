@@ -6217,6 +6217,11 @@ attrlist.parsed_tdt_finer2 = $.extend(
     attrlist.parsed_tdt,
     attrlist.finer2);
 
+// TDT + new FiNER attributes + spaces
+attrlist.parsed_tdt_finer2_spaces = $.extend(
+    true, {},
+    attrlist.parsed_tdt_spaces,
+    attrlist.finer2);
 
 // KLK structural attributes, for both Finnish and Swedish
 sattrlist.klk = {
